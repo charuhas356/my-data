@@ -1,0 +1,2 @@
+Step 1: Login to EPFO - https://unifiedportal-mem.epfindia.gov.in/memberinterface/ by using your UAN and password
+Step 2:  Click on 'Manage' tab and then click on e-nomination option
